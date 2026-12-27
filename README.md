@@ -41,6 +41,7 @@
     <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=node.js&amp;logoColor=white" alt="Node.js" />
     <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&amp;logo=express&amp;logoColor=white" alt="Express" />
     <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
     <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite" />
     <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&amp;logo=astro&amp;logoColor=white" alt="Astro" />
     <img src="https://img.shields.io/badge/Anime.js-2A1650?style=for-the-badge" alt="Anime.js" />
@@ -70,7 +71,8 @@
 <details open>
     <summary><strong>Salapiya</strong> — money tracker for Windows and Android.</summary>
     <ul>
-        <li>I wanted a clear record of my own money, so I learned Flutter and built this. I use it myself.</li>
+        <li>I wanted a clear record of my own money, so I learned Flutter and built this. I use it myself, and up to 30 people use it to manage their finances.</li>
+        <li>It started as a web prototype with Next.js and PostgreSQL, then I rebuilt it for Windows and Android.</li>
         <li>It works offline and keeps everything encrypted on your device. Syncing between devices is optional.</li>
         <li>Money is counted in whole centavos. Fixing a mistake keeps the original record and adds the correction.</li>
         <li>I also made its download website, with React and TypeScript.</li>
@@ -85,9 +87,10 @@
 <details>
     <summary><strong>TindaTrack</strong> — inventory and sales for small stores, like sari-sari stores.</summary>
     <ul>
-        <li>I designed, built and deployed all of it, with React, TypeScript, Express, PostgreSQL and Prisma.</li>
+        <li>I designed, built and deployed all of it as a prototype for my family's store, with React, TypeScript, Express, PostgreSQL and Prisma.</li>
         <li>The server checks every price and the stock before a sale is saved, and a sale is saved completely or not at all.</li>
         <li>Stock comes from a record of every movement, so you can always see where it went. Owners and staff can do different things.</li>
+        <li>Two people can't sell the last item at the same time, and there's a test for exactly that.</li>
     </ul>
     <p>
         <a href="https://tindatrack.pages.dev/">Live demo</a>
@@ -111,8 +114,9 @@
 <details>
     <summary><strong>HomeRoom</strong> — a shared place for landlords and tenants. Team project.</summary>
     <ul>
-        <li>It handles rent, households and announcements, with Laravel, PHP and Tailwind CSS.</li>
-        <li>I worked on both sides, the landlord's and the tenant's, and on dashboard parts the team could reuse.</li>
+        <li>It handles rent, households and announcements, with Laravel, PHP, Blade, Tailwind CSS and SQLite.</li>
+        <li>I built the payments for both sides: tenants send GCash, Maya or cash payments, and landlords review and confirm them.</li>
+        <li>I also built most of the landlord and tenant dashboards.</li>
     </ul>
     <p>
         <a href="https://github.com/COMP-016-Web-Development-Group-1/HomeRoom">Source</a>
@@ -139,9 +143,9 @@
 - <strong>Full-stack developer intern — RADMedics Corporation</strong><br />
 <small>Aug 2025 – Sep 2025 · Mandaluyong, Philippines</small>
 <ul>
-    <li>Built the company's website with Laravel and Tailwind CSS, with pages that fit any screen.</li>
-    <li>Organized its pages so courses and services are easy to find.</li>
-    <li>Deployed it, and made it load faster with smaller files, images that load when they're needed, and caching.</li>
+    <li>Built the landing, updates and contact pages of a new company website with Laravel and Tailwind CSS.</li>
+    <li>Assigned and checked my fellow interns' work, taught them, and reported to the company supervisor.</li>
+    <li>Handled deployment with my supervisor's guidance, including file compression, lazy loading and caching.</li>
 </ul>
 
 ### Education
